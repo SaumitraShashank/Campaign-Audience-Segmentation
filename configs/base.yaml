@@ -1,0 +1,14 @@
+project:
+  name: campaign_audience_segmentation
+  random_state: 42
+
+paths:
+  raw_data: data/raw/campaign_data.csv
+  processed_data: data/processed
+  predictions: data/predictions
+  model_dir: models
+  log_dir: logs
+
+logging:
+  level: INFO
+  filename: campaign_segmentation.log

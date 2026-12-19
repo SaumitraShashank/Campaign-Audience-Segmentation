@@ -1,0 +1,17 @@
+preprocessing:
+  n_quantiles: 1000
+  output_distribution: normal
+
+model:
+  algorithm: kmeans
+  cluster_candidates: [2, 3, 4, 5, 6, 7, 8]
+  n_init: 20
+  max_iter: 500
+  random_state: 42
+
+features: -CTR
+  -Conversion_Rate
+  -Video_Completion_Rate
+  -CPC
+  -CPM
+  -Frequency
